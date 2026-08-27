@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>AppInstaller</AssemblyName>
+    <RootNamespace>AppInstaller</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>便携程序安装器</Product>
+    <AssemblyTitle>便携程序安装器</AssemblyTitle>
+    <Company>AppInstaller</Company>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishTrimmed>false</PublishTrimmed>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\wallpaper.jpg" />
+    <EmbeddedResource Include="Tools\7za.exe" LogicalName="AppInstaller.Tools.7za.exe"
+                      Condition="Exists('Tools\7za.exe')" />
+    <EmbeddedResource Include="Tools\7z.exe" LogicalName="AppInstaller.Tools.7z.exe"
+                      Condition="Exists('Tools\7z.exe')" />
+    <EmbeddedResource Include="Tools\7z.dll" LogicalName="AppInstaller.Tools.7z.dll"
+                      Condition="Exists('Tools\7z.dll')" />
+    <EmbeddedResource Include="Tools\7zip-License.txt" LogicalName="AppInstaller.Tools.7zip-License.txt"
+                      Condition="Exists('Tools\7zip-License.txt')" />
+  </ItemGroup>
+
+</Project>
