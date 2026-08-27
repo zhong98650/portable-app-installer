@@ -1,0 +1,26 @@
+# Build output
+**/bin/
+**/obj/
+publish/
+artifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test and local files
+TestResults/
+*.log
+*.tmp
+*.bak
+
+# Original screenshots kept locally; optimized copies live in docs/images.
+/*.png
+
+# OS files
+Thumbs.db
+.DS_Store
